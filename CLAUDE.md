@@ -13,14 +13,24 @@ script in `index.html` applies it before the first paint). Fonts: Cormorant Gara
 ## Commands
 
 ```bash
-source ~/.nvm/nvm.sh && npm ci && npm run build   # the only gate
+source ~/.nvm/nvm.sh && npm ci && npm run build && npm test
 ```
+
+`npm run build && npm test` is the gate, and `.github/workflows/ci.yml` runs it on every push. The tests
+read the **built** site, so build first. Locally, `CHROMIUM_PATH=/usr/bin/google-chrome npm test` skips the
+Playwright browser download.
+
+- `tests/general.test.mjs`, `browser.test.mjs` and `lib.mjs` are the same in the four app sites. They come from
+  `../word-and-rijec-dot-com`, with a few per-page settings added to `general.test.mjs`.
+- `tests/page.test.mjs` holds this site's own rules. `tests/site.config.mjs` holds its pages and domain: a new
+  page needs a line there.
+- When a test fails, fix the page, not the test, unless the rule itself changed.
 
 ## Rules
 
 - Calm, very little copy.
 - Never write a root-relative `/…` path; pages one directory down use `asset(path, depth)`.
-- A new page needs an entry in `routes.jsx` twice: `routes` and `PAGES`.
+- A new page needs an entry in `routes.jsx` twice: `routes` and `PAGES`. It also needs one in `tests/site.config.mjs`.
 - `src/pages/Privacy.jsx` mirrors `../pomalo/PRIVACY.md`. Change both together.
 - Colours in `src/index.css` match the app's `ui/theme/Palette.kt`.
 
