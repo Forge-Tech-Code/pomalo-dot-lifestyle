@@ -34,9 +34,14 @@ Playwright browser download.
 - `src/pages/Privacy.jsx` mirrors `../pomalo/PRIVACY.md`. Change both together.
 - Colours in `src/index.css` match the app's `ui/theme/Palette.kt`.
 
+## Seasonal copy
+
+The home page has a Christmas part and a New Year part, both about what the app does, never an offer. Remove the first in
+early January and the second at the end of January, together with the store text (`../pomalo/store/play-console.md`).
+
 ## What is placeholder
 
-The price ($2.99), the copy, the icon, and the terms (an unreviewed draft). The Play link 404s until the
+The terms (an unreviewed draft). The Play link 404s until the
 app is listed. There are no app screenshots yet.
 
 ## Publishing
