@@ -1,7 +1,7 @@
 # pomalo-web
 
 The website for Pomalo: landing page, privacy policy and terms. Deployed to GitHub Pages at
-https://forge-tech-code.github.io/pomalo-web/; pomalo.lifestyle does not point there yet (see [TODO.md](TODO.md)).
+https://pomalo.lifestyle/.
 
 ```bash
 source ~/.nvm/nvm.sh   # Node 24
