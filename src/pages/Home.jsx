@@ -3,12 +3,10 @@ import PlayButton from '../components/PlayButton'
 import Seo from '../components/Seo'
 import ThemeButton from '../components/ThemeButton'
 
-/** What the app has today, in its own words (`../pomalo`: ui/home MenuItem, sound/Synth.kt, tools/audio/meditations/). */
+/** What the app has today, in its own words (`../pomalo`: ui/home MenuItem, sound/Synth.kt). */
 const WHAT = [
   ['breathe', 'Follow a ring in and out, from three to ten breaths a minute. Tap to pause.'],
-  ['guided meditation', 'Five short sessions, from two to seven minutes: arrive, pause, body scan, passing thoughts and kindness.'],
-  ['unguided meditation', 'Choose a length and sit in silence. A singing bowl rings at the end.'],
-  ['soundscapes', 'Rain, river, ocean, wind and night, and five soft tones. Made by the app as you listen, so they never loop.'],
+  ['soundscapes', 'Rain, river, ocean, wind and night, and five soft tones. Made by the app as you listen, so they never loop. Or choose silence, and a singing bowl rings at the end.'],
 ]
 
 // Seasonal: take Christmas out in early January, and the whole list out at the end of January.
@@ -21,7 +19,7 @@ const SEASON = [
 export default function Home() {
   return (
     <Layout>
-      <Seo title="Pomalo: breathing and meditation for Android" description="Take it slow. Breathe. One-time purchase on Google Play." />
+      <Seo title="Pomalo: breathing and soundscapes for Android" description="Take it slow. Breathe. One-time purchase on Google Play." />
       <main>
         <section className="sea">
           <div className="corner"><ThemeButton /></div>
