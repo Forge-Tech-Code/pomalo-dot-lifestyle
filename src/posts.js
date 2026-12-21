@@ -9,7 +9,6 @@ export const POSTS = [
     title: 'How to breathe slowly, without trying too hard',
     description: 'Four seconds in, six seconds out. How to find a slow breath that suits you, what to do when it feels like work, and when to stop.',
     date: '2026-12-21',
-    author: 'Beka',
   },
 ]
 

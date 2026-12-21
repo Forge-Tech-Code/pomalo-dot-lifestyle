@@ -11,7 +11,7 @@ export default function Blog() {
       {POSTS.map((post) => (
         <section key={post.slug}>
           <h2><a href={`${prefix(1)}blog/${post.slug}/`}>{post.title}</a></h2>
-          <p className="date">By {post.author}, <time dateTime={post.date}>{postDate(post.date)}</time></p>
+          <p className="date"><time dateTime={post.date}>{postDate(post.date)}</time></p>
           <p>{post.description}</p>
         </section>
       ))}
