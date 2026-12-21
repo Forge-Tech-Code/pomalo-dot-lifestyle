@@ -47,8 +47,7 @@ early January and the second at the end of January, together with the store text
 
 ## What is placeholder
 
-The terms (an unreviewed draft). The Play link 404s until the
-app is listed. There are no app screenshots yet.
+The terms (an unreviewed draft). There are no app screenshots yet.
 
 ## Publishing
 
