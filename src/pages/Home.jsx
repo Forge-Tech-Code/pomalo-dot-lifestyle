@@ -2,6 +2,7 @@ import Layout from '../components/Layout'
 import PlayButton from '../components/PlayButton'
 import Seo from '../components/Seo'
 import ThemeButton from '../components/ThemeButton'
+import { site } from '../siteInfo'
 
 /** What the app has today, in its own words (`../pomalo`: ui/home MenuItem, sound/Synth.kt). */
 const WHAT = [
@@ -15,11 +16,32 @@ const SEASON = [
   ['for the new year', 'A resolution you can keep: five quiet minutes a day. No streaks to lose, nothing to catch up on.'],
 ]
 
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', name: site.name, url: site.url },
+    {
+      '@type': 'MobileApplication',
+      name: site.name,
+      url: site.url,
+      operatingSystem: 'Android 8.0+',
+      applicationCategory: 'HealthApplication',
+      installUrl: site.playUrl,
+      offers: { '@type': 'Offer', price: site.priceValue, priceCurrency: 'USD' },
+      publisher: { '@type': 'Organization', name: site.company, url: site.companyUrl },
+    },
+  ],
+}
+
 /** A first screen with the app's breathing ring to breathe along with, then a few quiet lines. All CSS, no images. */
 export default function Home() {
   return (
     <Layout>
-      <Seo title="Pomalo: breathing and soundscapes for Android" description="Take it slow. Breathe. One-time purchase on Google Play." />
+      <Seo
+        title="Pomalo: breathing app and soundscapes for Android"
+        description={`Follow a slow breathing ring, or listen to rain, river and ocean. A calm breathing app for Android with no account and no ads. ${site.price}, once.`}
+        jsonLd={jsonLd}
+      />
       <main>
         <section className="sea">
           <div className="corner"><ThemeButton /></div>
@@ -48,7 +70,7 @@ export default function Home() {
               <li key={name}><h2>{name}</h2><p>{text}</p></li>
             ))}
           </ul>
-          <p className="quiet">Light, dark and Christmas. No account, no ads, and nothing leaves your phone.</p>
+          <p className="quiet">A breathing app for Android. Light, dark and Christmas. No account, no ads, and nothing leaves your phone.</p>
         </section>
       </main>
     </Layout>
