@@ -34,6 +34,12 @@ Playwright browser download.
 - `src/pages/Privacy.jsx` mirrors `../pomalo/PRIVACY.md`. Change both together.
 - Colours in `src/index.css` match the app's `ui/theme/Palette.kt`.
 
+## Blog
+
+- `src/posts.js` lists the posts, newest first. Each body is `src/posts/<slug>.jsx`. The app's menu links to `/blog/`: never move it.
+- A new post needs: an entry in `src/posts.js`, its body, a line in `BODIES` in `src/pages/Post.jsx`, and one in `public/sitemap.xml`. Routes and tests follow from `src/posts.js`.
+- No health claims and no invented stories. The owner reads a post before it goes live.
+
 ## Seasonal copy
 
 The home page has a Christmas part and a New Year part, both about what the app does, never an offer. Remove the first in

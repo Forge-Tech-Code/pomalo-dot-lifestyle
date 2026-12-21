@@ -9,6 +9,7 @@ export default function Layout({ depth = 0, children }) {
       {children}
       <footer>
         <nav>
+          <a href={`${home}blog/`}>Blog</a>
           <a href={`${home}privacy/`}>Privacy</a>
           <a href={`${home}terms/`}>Terms</a>
           <a href={`mailto:${site.email}`}>{site.email}</a>

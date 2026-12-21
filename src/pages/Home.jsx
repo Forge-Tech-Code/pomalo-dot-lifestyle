@@ -5,7 +5,7 @@ import ThemeButton from '../components/ThemeButton'
 
 /** What the app has today, in its own words (`../pomalo`: ui/home MenuItem, sound/Synth.kt). */
 const WHAT = [
-  ['breathe', 'Follow a ring in and out, from three to ten breaths a minute. Tap to pause.'],
+  ['breathe', 'Follow a ring in and out, from three to ten breaths a minute. Tap to pause. Everything but the ring fades away while you do.'],
   ['soundscapes', 'Rain, river, ocean, wind and night, and five soft tones. Made by the app as you listen, so they never loop. Or choose silence, and a singing bowl rings at the end.'],
 ]
 
@@ -48,7 +48,7 @@ export default function Home() {
               <li key={name}><h2>{name}</h2><p>{text}</p></li>
             ))}
           </ul>
-          <p className="quiet">Light, dark and Christmas. No account, no ads, and nothing leaves your phone.</p>
+          <p className="quiet">Light, dark, Christmas and New Year. No account, no ads, and nothing leaves your phone.</p>
         </section>
       </main>
     </Layout>
