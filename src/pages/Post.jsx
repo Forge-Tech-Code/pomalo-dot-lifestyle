@@ -11,7 +11,7 @@ export default function Post({ post }) {
   return (
     <Prose title={post.title} depth={2}>
       <Seo title={post.title} description={post.description} path={`blog/${post.slug}/`} type="article" />
-      <p className="date"><time dateTime={post.date}>{postDate(post.date)}</time></p>
+      <p className="date">By {post.author}, <time dateTime={post.date}>{postDate(post.date)}</time></p>
       <Body />
       <div className="end">
         <p>Pomalo is a quiet app with a ring to breathe along with.</p>
