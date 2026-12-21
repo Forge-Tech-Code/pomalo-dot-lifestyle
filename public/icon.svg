@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
   <!-- The app's launcher icon. -->
-  <rect x="18" y="18" width="72" height="72" rx="18" fill="#5E7F86"/>
-  <circle cx="54" cy="54" r="16" fill="#F1EDE3" fill-opacity=".13" stroke="#F1EDE3" stroke-width="3"/><circle cx="54" cy="54" r="23" fill="none" stroke="#F1EDE3" stroke-opacity=".6" stroke-width="1.8"/><circle cx="54" cy="54" r="29.5" fill="none" stroke="#F1EDE3" stroke-opacity=".3" stroke-width="1.4"/>
+  <rect x="18" y="18" width="72" height="72" rx="18" fill="#111A20"/>
+  <path fill="#F1EDE3" d="M35,55A19,19 0,0 1,73 55z"/><path fill="#9DBFC4" d="M24,62.5Q54,57.9 84,62.5Q54,67.1 24,62.5z"/><path fill="#9DBFC4" d="M35,70.5Q54,66.5 73,70.5Q54,74.5 35,70.5z"/><path fill="#9DBFC4" d="M45,77.5Q54,74.1 63,77.5Q54,80.9 45,77.5z"/>
 </svg>
