@@ -90,4 +90,15 @@ describe('page: Pomalo in the browser', () => {
       await context.close()
     }
   })
+
+  test('P06 the breathing ring moves, and holds still for a visitor who asks for less motion', async () => {
+    for (const [reducedMotion, moving] of [['no-preference', true], ['reduce', false]]) {
+      const { page, context } = await visit('/', { reducedMotion })
+      const names = await page.locator('.ring circle').evaluateAll((els) => els.map((el) => getComputedStyle(el).animationName))
+      const words = await page.locator('.breath').evaluate((el) => getComputedStyle(el).visibility)
+      await context.close()
+      assert.ok(names.length > 0 && names.every((n) => (n !== 'none') === moving), `${reducedMotion}: ${names}`)
+      assert.equal(words, moving ? 'visible' : 'hidden')
+    }
+  })
 })
