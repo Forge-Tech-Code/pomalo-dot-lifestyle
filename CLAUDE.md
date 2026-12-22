@@ -51,7 +51,7 @@ The terms (an unreviewed draft). There are no app screenshots yet.
 
 ## Publishing
 
-The repo is `Forge-Tech-Code/pomalo-web` on GitHub, and it is **public**. Commit messages carry no
+The repo is `Forge-Tech-Code/pomalo-dot-lifestyle` on GitHub, and it is **public**. Commit messages carry no
 `Co-Authored-By` or session trailers. The domain is **pomalo.lifestyle** (`public/CNAME`, `site.url`).
 `.github/workflows/deploy.yml` (copied from `booknook-dot-lol`) builds and deploys to GitHub Pages on every
 push to `main`. `public/sitemap.xml` is hand-written: a new page needs a line there too. `public/og.png` is a

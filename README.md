@@ -1,4 +1,4 @@
-# pomalo-web
+# pomalo-dot-lifestyle
 
 The website for Pomalo: landing page, privacy policy and terms. Deployed to GitHub Pages at
 https://pomalo.lifestyle/.

@@ -5,7 +5,7 @@ import { POSTS } from '../src/posts.js'
 export const site = {
   origin: 'https://pomalo.lifestyle',
   // The github.io project-pages path, which the same build must also work under.
-  subPath: '/pomalo-web/',
+  subPath: '/pomalo-dot-lifestyle/',
   pages: [
     { path: '/', lang: 'en', indexable: true, minText: 500 },
     { path: '/privacy/', lang: 'en', indexable: true, minText: 500, minDescription: 20, jsonLd: false },
