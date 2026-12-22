@@ -9,7 +9,7 @@ export default function Privacy() {
       <Seo title="Privacy · Pomalo" description="Pomalo keeps everything on your phone." path="privacy/" />
       <p className="lede">
         Pomalo, an app by Forge-Tech LLC, has no account, no analytics, no advertising and no tracking. It asks for no permissions and has no
-        internet access: what you put in it stays on your phone. The blog in the menu is a web page, which opens in your browser. Phone backups to Google are switched off, so
+        internet access: what you put in it, including your sessions, how they went and your notes, stays on your phone. The blog comes with the app. Phone backups to Google are switched off, so
         uninstalling the app deletes your data.
       </p>
 

@@ -6,8 +6,9 @@ import { site } from '../siteInfo'
 
 /** What the app has today, in its own words (`../pomalo`: ui/home MenuItem, sound/Synth.kt). */
 const WHAT = [
-  ['breathe', 'Follow a ring in and out, from three to ten breaths a minute. Tap to pause. Everything but the ring fades away while you do.'],
+  ['breathe', 'Follow a ring in and out, from three to ten breaths a minute. Or box breathing, a long hum with a foghorn, or a breath hold, each counted in the ring, with lengths you choose. Tap to begin, and to pause. After a few seconds the rest fades away.'],
   ['soundscapes', 'Rain, river, ocean, wind and night, and five soft tones. Made by the app as you listen, so they never loop. Or choose silence, and a singing bowl rings at the end.'],
+  ['history', 'Each session lands on a calendar. Say how it went and leave a note, if you like. Tap a day to read it back.'],
 ]
 
 // Seasonal: take Christmas out in early January, and the whole list out at the end of January.
