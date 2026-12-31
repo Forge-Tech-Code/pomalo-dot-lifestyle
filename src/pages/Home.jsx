@@ -11,10 +11,9 @@ const WHAT = [
   ['history', 'Each session lands on a calendar. Say how it went and leave a note, if you like. Tap a day to read it back.'],
 ]
 
-// Seasonal: take Christmas out in early January, and the whole list out at the end of January.
+// Seasonal: take the whole list out at the end of January.
 const SEASON = [
-  ['for Christmas', 'A look in pine green and candle gold, with slow falling snow. It is in Settings, whenever you like.'],
-  ['for the new year', 'A resolution you can keep: five quiet minutes a day. No streaks to lose, nothing to catch up on.'],
+  ['for the new year', 'A resolution you can keep: five quiet minutes a day. No streaks to lose, nothing to catch up on. There is a New Year look too, midnight blue with faint gold sparks, in Settings.'],
 ]
 
 const jsonLd = {
